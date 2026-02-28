@@ -1,2 +1,2 @@
 Hello, this is my first Git file.
-Adding second line to test Git.
+Adding line to test Git.
