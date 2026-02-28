@@ -1,2 +1,3 @@
 Hello, this is my first Git file.
 Adding line to test Git.
+This line is added in features3 branch.
